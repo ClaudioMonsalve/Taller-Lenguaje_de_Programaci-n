@@ -1,2 +1,11 @@
+<<<<<<< HEAD
 target/
 project/target/
+=======
+*.class
+*.tasty
+*.log
+
+# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
+hs_err_pid*
+>>>>>>> 04466569f13619306e3f70802d2d7fc56c180d59
