@@ -15,5 +15,14 @@ El proyecto implementa un Lenguaje de Dominio Específico (DSL) para la validaci
 ## Instrucciones de Ejecución
 
 Para iniciar el entorno y ejecutar el prototipo de validación en la consola:
-```bash
-sbt run
+
+    sbt run
+
+Para ejecutar la suite de pruebas unitarias (configurada con el framework MUnit) que evalúa casos válidos, casos límite y errores de sintaxis:
+
+    sbt test
+
+## Autores
+* **Claudio Monsalve**
+* **Jaime Araya**
+* **Mauricio Muñoz**
